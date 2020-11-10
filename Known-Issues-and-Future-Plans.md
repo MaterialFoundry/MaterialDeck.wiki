@@ -4,6 +4,9 @@
 * SD software takes a long time to load action settings
 * Not all Control Button icons are centered
 * 'Other' action lacks proper background color settings
+* Server doesn't seem to work in OSX
+* Newly created actions don't properly show the correct options at the start
+* File paths to images are not allowed to have '?' in them
 
 ## Future Plans
 * Add volume control for 'Playlist' action
