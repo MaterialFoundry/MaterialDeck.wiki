@@ -36,5 +36,5 @@ Many of the MD actions will assign icons to the buttons. Some have the option to
 
 ### Changing the Default Icons
 Various actions have default icons assigned to them (such as the 'Playlist'action, when set to 'Stop All'). Besides changing the icon on a button-by-button basis, as described above, you can change the default icon. The icons are stored in the MD plugin folder.<br>
-In windows: %appdata%\Elgato\StreamDeck\Plugins\com.cdeenen.materialdeck.sdPlugin\action\images
+In windows: %appdata%\Elgato\StreamDeck\Plugins\com.cdeenen.materialdeck.sdPlugin\action\images<br>
 In macOS: ~/Library/Application Support/com.elgato.StreamDeck/Plugins/com.cdeenen.materialdeck.sdPlugin/action/images
