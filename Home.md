@@ -14,8 +14,9 @@ Instructions can be found [here](https://github.com/CDeenen/MaterialDeck/wiki/In
 * [Combat Tracker Actions](https://github.com/CDeenen/MaterialDeck/wiki/Combat-Tracker-Actions) (to be written)
 * [Other Actions](https://github.com/CDeenen/MaterialDeck/wiki/Other-Actions) (to be written)
 
-## Known Issues and Future Plans
-[Click here](https://github.com/CDeenen/MaterialDeck/wiki/Known-Issues-and-Future-Plans)
+## Known Issues
+[Click here](https://github.com/CDeenen/MaterialDeck/issues)
+
 
 ## Relevant Github pages
 * [Module](https://github.com/CDeenen/MaterialDeck)
