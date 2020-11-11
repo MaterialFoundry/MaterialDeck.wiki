@@ -6,6 +6,7 @@ The image below gives an example of using the Move action in a token control scr
 
 Only the bottom right buttons are assigned to the Move action, the others are from the Token and Macro actions.
 
+# Configuration
 ### Mode
 Select between either moving the canvas, or moving the selected token
 
