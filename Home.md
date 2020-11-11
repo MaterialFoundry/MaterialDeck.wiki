@@ -6,11 +6,11 @@ Instructions can be found [here](https://github.com/CDeenen/MaterialDeck/wiki/In
 ## Instructions
 * [Getting Started](https://github.com/CDeenen/MaterialDeck/wiki/Getting-Started)
 * [Module Setup](https://github.com/CDeenen/MaterialDeck/wiki/Module-Setup)
-* [Playlist Actions](https://github.com/CDeenen/MaterialDeck/wiki/Playlist-Actions) (to be written)
-* [Soundboard Actions](https://github.com/CDeenen/MaterialDeck/wiki/Soundboard-Actions) (to be written)
+* [Playlist Actions](https://github.com/CDeenen/MaterialDeck/wiki/Playlist-Actions)
+* [Soundboard Actions](https://github.com/CDeenen/MaterialDeck/wiki/Soundboard-Actions)
 * [Token Actions](https://github.com/CDeenen/MaterialDeck/wiki/Token-Actions)
 * [Move Actions](https://github.com/CDeenen/MaterialDeck/wiki/Move-Actions)
-* [Macro Actions](https://github.com/CDeenen/MaterialDeck/wiki/Macro-Actions) (to be written)
+* [Macro Actions](https://github.com/CDeenen/MaterialDeck/wiki/Macro-Actions)
 * [Combat Tracker Actions](https://github.com/CDeenen/MaterialDeck/wiki/Combat-Tracker-Actions)
 * [Other Actions](https://github.com/CDeenen/MaterialDeck/wiki/Other-Actions) (to be written)
 
