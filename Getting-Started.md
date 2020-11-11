@@ -14,6 +14,10 @@ With everything [installed](https://github.com/CDeenen/MaterialDeck/wiki/Install
 Besides Material Deck specific actions, you could also add other actions, just have a look through the different actions, and you can install more by pressing the 'More Actions' button on the lower right or by manually installing them if you find plugins on the internet. The actions you will probably want to look at are the 'Create Folder' and 'Switch Profile' actions. With the 'Create Folder' action, you can a button to open a folder, this folder can then contain different actions, allowing you to set up different screens, such as a combat tracker screen, or a playlist control screen. Using the 'Switch Profile' action, you can do similar things, but you'll be changing profiles.<br>
 You can delete actions by selecting them and pressing the delete key, or by pressing the trash can in the upper right in the property inspector. Another useful thing is that you can copy and paste actions (and their configuration) by right clicking the button in the SD software and clicking copy or paste (or use the CTRL+C and CTRL+V hotkeys).
 
+The image below shows the Stream Deck software.
+
+![](https://github.com/CDeenen/MaterialDeck/blob/Master/wiki/img/StreamDeckSoftware.png)
+
 ## Important Notes on Foundry-Assigned Text and Icons
 Text that is assigned by Foundry, such as track names, can be problematic due to their length. The module automatically tries to split text up into multiple lines at spaces, but right now it will not split long words (this will change in the future). Long words or long sentences might not properly show up on the display. It is advisable to change the names of things like tracks, in order for them to display properly.<br>
 <br>
