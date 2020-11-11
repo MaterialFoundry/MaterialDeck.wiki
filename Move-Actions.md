@@ -1,4 +1,10 @@
-The Move action allows you to move either the selected token, or the canvas.
+The Move action allows you to move either the selected token, or the canvas.<br>
+<br>
+The image below gives an example of using the Move action in a token control screen. It has been taken from the provided example XL profile.
+
+![](https://github.com/CDeenen/MaterialDeck/blob/Master/wiki/img/TokenControl.png)
+
+Only the bottom right buttons are assigned to the Move action, the others are from the Token and Macro actions.
 
 ### Mode
 Select between either moving the canvas, or moving the selected token
