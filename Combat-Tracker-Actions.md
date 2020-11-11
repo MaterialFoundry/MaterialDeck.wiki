@@ -1,5 +1,17 @@
-The Combat Tracker action has function to control the combat, and display Foundry's combat tracker
+The Combat Tracker action has function to control the combat, and display Foundry's combat tracker.
+See the image below for an example on how to set up a combat tracker screen. It has been taken from the provided example XL profile.
 
+![](https://github.com/CDeenen/MaterialDeck/blob/Master/wiki/img/CombatTracker.png)
+
+Button functions in the image:
+Top row, from left to right:
+* Back - Exits this folder to go back to the home page of the profile
+* Mode: Current Turn's Combatant
+* Other buttons, Mode: Function
+
+Other rows show the combatants in the initiative tracker
+
+# Configuration
 ## Mode
 Select the mode of the action:
 * Combatants - Display information of combatants in the combat tracker
