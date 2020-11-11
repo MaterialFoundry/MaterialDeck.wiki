@@ -11,7 +11,7 @@ Instructions can be found [here](https://github.com/CDeenen/MaterialDeck/wiki/In
 * [Token Actions](https://github.com/CDeenen/MaterialDeck/wiki/Token-Actions)
 * [Move Actions](https://github.com/CDeenen/MaterialDeck/wiki/Move-Actions)
 * [Macro Actions](https://github.com/CDeenen/MaterialDeck/wiki/Macro-Actions) (to be written)
-* [Combat Tracker Actions](https://github.com/CDeenen/MaterialDeck/wiki/Combat-Tracker-Actions) (to be written)
+* [Combat Tracker Actions](https://github.com/CDeenen/MaterialDeck/wiki/Combat-Tracker-Actions)
 * [Other Actions](https://github.com/CDeenen/MaterialDeck/wiki/Other-Actions) (to be written)
 
 ## Known Issues
