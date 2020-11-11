@@ -1,4 +1,4 @@
-The Combat Tracker action has function to control the combat, and display Foundry's combat tracker.
+The Combat Tracker action has function to control the combat, and display Foundry's combat tracker.<br>
 See the image below for an example on how to set up a combat tracker screen. It has been taken from the provided example XL profile.
 
 ![](https://github.com/CDeenen/MaterialDeck/blob/Master/wiki/img/CombatTracker.png)
