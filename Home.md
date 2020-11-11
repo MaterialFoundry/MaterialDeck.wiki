@@ -12,7 +12,7 @@ Instructions can be found [here](https://github.com/CDeenen/MaterialDeck/wiki/In
 * [Move Actions](https://github.com/CDeenen/MaterialDeck/wiki/Move-Actions)
 * [Macro Actions](https://github.com/CDeenen/MaterialDeck/wiki/Macro-Actions)
 * [Combat Tracker Actions](https://github.com/CDeenen/MaterialDeck/wiki/Combat-Tracker-Actions)
-* [Other Actions](https://github.com/CDeenen/MaterialDeck/wiki/Other-Actions) (to be written)
+* [Other Actions](https://github.com/CDeenen/MaterialDeck/wiki/Other-Actions)
 
 ## Known Issues
 [Click here](https://github.com/CDeenen/MaterialDeck/issues)
