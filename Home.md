@@ -9,7 +9,7 @@ Instructions can be found [here](https://github.com/CDeenen/MaterialDeck/wiki/In
 * [Playlist Actions](https://github.com/CDeenen/MaterialDeck/wiki/Playlist-Actions) (to be written)
 * [Soundboard Actions](https://github.com/CDeenen/MaterialDeck/wiki/Soundboard-Actions) (to be written)
 * [Token Actions](https://github.com/CDeenen/MaterialDeck/wiki/Token-Actions)
-* [Move Actions](https://github.com/CDeenen/MaterialDeck/wiki/Move-Actions) (to be written)
+* [Move Actions](https://github.com/CDeenen/MaterialDeck/wiki/Move-Actions)
 * [Macro Actions](https://github.com/CDeenen/MaterialDeck/wiki/Macro-Actions) (to be written)
 * [Combat Tracker Actions](https://github.com/CDeenen/MaterialDeck/wiki/Combat-Tracker-Actions) (to be written)
 * [Other Actions](https://github.com/CDeenen/MaterialDeck/wiki/Other-Actions) (to be written)
