@@ -9,3 +9,5 @@ These will be explained in the relevant wiki pages for the specific actions: [Pl
 <br>
 Below that, you will find the 'Enable module' checkbox. Ticking this box enables the module.<br>
 At the bottom you'll find the 'Stream Deck Model' selection box. Here you can select the model of your stream deck. This is optional, all it does is change the amount of macros and sounds that you can assign in the macro and soundboard configuration screens. If you have a smaller Stream Deck, you might not want to have a screen filled with 64 macros, since you probably won't use that many (you can, if you want to, though).
+
+![](https://github.com/CDeenen/MaterialDeck/blob/Master/wiki/img/ModuleSettings.png)
