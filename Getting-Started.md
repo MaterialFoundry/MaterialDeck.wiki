@@ -26,7 +26,6 @@ Not all image formats are (currently) supported. The following formats are suppo
 * png
 * svg
 * webp
-Right now, the path to the icon is not allowed to contain '?' (except when it's directly after the format), and the file name must end with its format, unless the format is followed by a '?', as is the case with icons made with tokenizer.
 
 ## Changing the Button Text and Icon
 ### Changing the Text
