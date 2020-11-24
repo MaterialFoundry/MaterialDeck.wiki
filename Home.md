@@ -2,13 +2,11 @@ Material Deck is a Foundry VTT module that allows you to control certain Foundry
 
 Feel free to join the [Material Foundry Discord server](https://discord.gg/3hd4G6TkmA) that's dedicated to hardware based Foundry modules. There you can discuss this and other modules, discuss any problems you run into, or ask questions about these modules.
 
-**This module is still in beta, so be prepared for problems!**<br>
+This module is quite big, with tons of features. This means that there is a lot that can go wrong.<br>
 If you run into problems or have suggestions, please [create a new issue](https://github.com/CDeenen/MaterialDeck/issues) here on github, contact me, or report it in the Material Foundry Discord server.
 
-## Installation
-Instructions can be found [here](https://github.com/CDeenen/MaterialDeck/wiki/Installation)
-
 ## Instructions
+* [Installation](https://github.com/CDeenen/MaterialDeck/wiki/Installation)
 * [Getting Started](https://github.com/CDeenen/MaterialDeck/wiki/Getting-Started)
 * [Module Setup](https://github.com/CDeenen/MaterialDeck/wiki/Module-Setup)
 * [Playlist Actions](https://github.com/CDeenen/MaterialDeck/wiki/Playlist-Actions)
@@ -33,4 +31,5 @@ Author: Cristian Deenen
 Email: csdeenen@outlook.com
 Discord: Cris#6864
 
-Special thanks to Asmodeus#7588 who made this module possible by generously donating a Stream Deck XL
+Special thanks to Asmodeus#7588 who made this module possible by generously donating a Stream Deck XL<br>
+And thanks to Kruvek#9027 and Guoccamolé#5843 for debugging
