@@ -24,7 +24,7 @@ If you run into problems or have suggestions, please [create a new issue](https:
 ## Relevant Github pages
 * [Module](https://github.com/CDeenen/MaterialDeck)
 * [Stream Deck plugin and profile](https://github.com/CDeenen/MaterialDeck_SD)
-* [Server app](https://github.com/CDeenen/MaterialDeck_Server)
+* [Server app](https://github.com/CDeenen/MaterialServer)
 
 ## Credits
 Author: Cristian Deenen
