@@ -16,10 +16,14 @@ Other rows show 3 different playlists (1 per row):
 # Module Configuration
 You need to configure the playlist control in the Foundry [module settings](https://github.com/CDeenen/MaterialDeck/wiki/Module-Setup). At the top you will find the 'Playlist Configuration' button. Clicking it opens the configuration screen, as shown below.
 
-There are 2 sections: 'Play Method', and 'Playlists'.
+There are 2 sections: 'Settings', and 'Playlists'.
 
-### Play Method
-The play method determines what to do when a track is playing, while another track is requested. By setting it to 'Unrestricted', you can play as many tracks at the same time as you want. Setting it to 'One track per playlist' will automatically stop all playing tracks in the playlist, ensuring that only one track is playing at a time. Setting 'Play Method' to 'One track in total' will limit playback to only one track in total.<br>
+![](https://github.com/CDeenen/MaterialDeck/blob/Master/wiki/img/PlaylistConfig.png)
+
+## Settings
+### Default Play Mode
+The play mode determines what to do when a track is playing, while another track is requested. By setting it to 'Unrestricted', you can play as many tracks at the same time as you want. Setting it to 'One track per playlist' will automatically stop all playing tracks in the playlist, ensuring that only one track is playing at a time. Setting 'Play Method' to 'One track in total' will limit playback to only one track in total.<br>
+This setting sets the default play mode, which can be overridden for each separate playlist, which will be discussed below.<br>
 <br>
 Options:
 * Unrestricted - Play as many tracks at the same time as you want
@@ -28,11 +32,16 @@ Options:
 
 **Note:** This play method only applies if tracks are started using the Stream Deck, you can still play more tracks using Foundry's internal audio player.
 
-### Playlists
-Here you can select which playlists can be controlled with the module. You can select up to 9 playlists, where the playlist number corresponds with the number you have to fill in in the property inspector.
+### Number of playlists
+This sets the number of playlists that will be displayed. You can make this number as high or low as you want. This only changes the amount of playlists that are displayed, not the amount of playlists that can be controlled (there is no upper limit, as long as Foundry doesn't crash).
 
-![](https://github.com/CDeenen/MaterialDeck/blob/Master/wiki/img/PlaylistConfig.png)
 
+
+## Playlists
+Here you can select which playlists can be controlled with the module. You can manage as many playlists as you've set at 'Number of playlists', where the playlist number corresponds with the number you have to fill in in the property inspector (see below).<br>
+For each playlist you can set the play mode, which overrides the default play mode for that specific playlist.<br>
+<br>
+<b>Note:</b> While you can assign the same playlist to multiple playlists in this configuration screen, only the play method of the first instance will be applied.
 
 # Stream Deck Configuration
 ## Mode
