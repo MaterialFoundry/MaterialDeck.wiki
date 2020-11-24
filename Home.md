@@ -5,6 +5,8 @@ Feel free to join the [Material Foundry Discord server](https://discord.gg/3hd4G
 This module is quite big, with tons of features. This means that there is a lot that can go wrong.<br>
 If you run into problems or have suggestions, please [create a new issue](https://github.com/CDeenen/MaterialDeck/issues) here on github, contact me, or report it in the Material Foundry Discord server.
 
+[![Youtube Video](https://github.com/CDeenen/MaterialDeck/wiki/Youtube.png)](https://youtu.be/7h5Ew8cJYxg "FoundryVTT Material Deck Demonstration")
+
 ## Supported Stream Deck Models
 All Stream Deck models should be supported, since everything on the Stream Deck side is handled by the Stream Deck software.<br>
 Currently, there is only a default profile for the Stream Deck XL, but you might be able to customize it to fit another model. If you do, I'd appreciate it if you'd be willing to share it with the community. Just contact me on Discord (Cris#6864) or send me an email: cdeenen@outlook.com, and I'll add it to the github page.
