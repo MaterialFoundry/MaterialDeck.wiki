@@ -17,6 +17,7 @@ Currently, there is only a profile for the XL variant, but this can serve as an 
 1. Double-click the file, this should load the profile into the Stream Deck software
 
 ### Installing the server
-The server has only been tested on Windows 10
+The server has only been tested on Windows and OSX
 1. Download the latest version [here](https://github.com/CDeenen/MaterialDeck_Server/releases)
-1. Double-click the file to start the server (needs to be done everytime you want to use the module)
+1. Extract the archive
+1. Double-click the file to start the server (needs to be done every time you want to use the module)
