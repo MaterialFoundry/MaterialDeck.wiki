@@ -9,7 +9,9 @@ If you run into problems or have suggestions, please [create a new issue](https:
 
 ## Supported Stream Deck Models
 All Stream Deck models should be supported, since everything on the Stream Deck side is handled by the Stream Deck software.<br>
-Currently, there is only a default profile for the Stream Deck XL, but you might be able to customize it to fit another model. If you do, I'd appreciate it if you'd be willing to share it with the community. Just contact me on Discord (Cris#6864) or send me an email: cdeenen@outlook.com, and I'll add it to the github page.
+Currently, there is a default profile for the normal Stream Deck, and the XL, it is possible to customize those to fit the Mini.<br>
+I expect that the profile for the normal Stream Deck also works on Stream Deck Mobile, but this is untested.
+If you create a new profile, I'd appreciate it if you'd be willing to share it with the community. Just contact me on Discord (Cris#6864) or send me an email: cdeenen@outlook.com, and I'll add it to the github page.
 
 ## Instructions
 * [Installation](https://github.com/CDeenen/MaterialDeck/wiki/Installation)
