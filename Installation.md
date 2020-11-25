@@ -12,7 +12,7 @@ https://raw.githubusercontent.com/CDeenen/MaterialDeck/Master/module.json
 1. Press 'Install' in the pop-up
 
 ### Installing the Stream Deck profile (optional)
-Currently, there is only a profile for the XL variant, but this can serve as an example for other variants
+Currently, there is a profile for the normal and XL Stream Deck variants. You don't have to use these profiles, but they can serve as an example.
 1. Download the latest profile (ending with .streamDeckProfile) from [here](https://github.com/CDeenen/MaterialDeck_SD/releases)
 1. Double-click the file, this should load the profile into the Stream Deck software
 
