@@ -18,6 +18,6 @@ Currently, there is a profile for the normal and XL Stream Deck variants. You do
 
 ### Installing the server
 The server has only been tested on Windows and OSX
-1. Download the latest version [here](https://github.com/CDeenen/MaterialDeck_Server/releases)
+1. Download the latest version [here](https://github.com/CDeenen/MaterialServer/releases)
 1. Extract the archive
 1. Double-click the file to start the server (needs to be done every time you want to use the module)
