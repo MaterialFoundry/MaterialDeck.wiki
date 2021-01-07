@@ -17,13 +17,15 @@ If you create a new profile, I'd appreciate it if you'd be willing to share it w
 * [Installation](https://github.com/CDeenen/MaterialDeck/wiki/Installation)
 * [Getting Started](https://github.com/CDeenen/MaterialDeck/wiki/Getting-Started)
 * [Module Setup](https://github.com/CDeenen/MaterialDeck/wiki/Module-Setup)
-* [Playlist Actions](https://github.com/CDeenen/MaterialDeck/wiki/Playlist-Actions)
-* [Soundboard Actions](https://github.com/CDeenen/MaterialDeck/wiki/Soundboard-Actions)
-* [Token Actions](https://github.com/CDeenen/MaterialDeck/wiki/Token-Actions)
-* [Move Actions](https://github.com/CDeenen/MaterialDeck/wiki/Move-Actions)
-* [Macro Actions](https://github.com/CDeenen/MaterialDeck/wiki/Macro-Actions)
-* [Combat Tracker Actions](https://github.com/CDeenen/MaterialDeck/wiki/Combat-Tracker-Actions)
+* [Combat Tracker Action](https://github.com/CDeenen/MaterialDeck/wiki/Combat-Tracker-Action)
+* [External Module Action](https://github.com/CDeenen/MaterialDeck/wiki/External-Modules)
+* [Macro Action](https://github.com/CDeenen/MaterialDeck/wiki/Macro-Action)
+* [Move Action](https://github.com/CDeenen/MaterialDeck/wiki/Move-Action)
 * [Other Actions](https://github.com/CDeenen/MaterialDeck/wiki/Other-Actions)
+* [Playlist Action](https://github.com/CDeenen/MaterialDeck/wiki/Playlist-Action)
+* [Scene Action](https://github.com/CDeenen/MaterialDeck/wiki/Scene-Action)
+* [Soundboard Action](https://github.com/CDeenen/MaterialDeck/wiki/Soundboard-Action)
+* [Token Action](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action)
 
 ## Known Issues
 [Click here](https://github.com/CDeenen/MaterialDeck/issues)
@@ -40,4 +42,6 @@ Email: csdeenen@outlook.com
 Discord: Cris#6864
 
 Special thanks to Asmodeus#7588 who made this module possible by generously donating a Stream Deck XL<br>
-And thanks to Kruvek#9027 and Guoccamolé#5843 for debugging
+And thanks to Kruvek#9027 and Guoccamolé#5843 for debugging.<br>
+<br>
+Please consider supporting me on [Patreon](https://www.patreon.com/materialfoundry), and feel free to join the Material Foundry [Discord server](https://discord.gg/3hd4G6TkmA).
