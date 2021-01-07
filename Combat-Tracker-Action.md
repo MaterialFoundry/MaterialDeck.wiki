@@ -25,7 +25,7 @@ Display information of combatants in the combat tracker. When the mode is set to
 Set the number in the combat tracker of the token you want to display. So the first token in the combat tracker would be nr 1, the second nr 2, etc
 
 ### Other Settings
-All other settings are similar to the [Token Action](https://github.com/CDeenen/MaterialDeck/wiki/Token-Actions#configuration).
+All other settings are similar to the [Token Action](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action#configuration).
 
 ## Mode: Function
 Gives the button a function to control the combat tracker
