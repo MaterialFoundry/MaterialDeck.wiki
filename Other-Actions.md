@@ -2,7 +2,6 @@ With the Other Actions action, you can do various things.
 
 You can select one of these modes:
 * Pause Game - Pause or resume the game
-* Scene Selection - Select and/or activate scenes
 * Control Buttons - Toggle control buttons (the ones on the left of the screen)
 * Darkness Control - Control or display the scene darkness level
 * Roll Tables - Open or roll roll tables
@@ -14,41 +13,6 @@ You can select one of these functions:
 * Pause Game - Pauses the game
 * Resume Game - Resumes the game
 * Toggle Pause - Toggles between pause and resume
-
-#### On Color
-Sets the color of the ring that's shown on the button when the function is on.
-
-#### Off Color
-Sets the color of the ring that's shown on the button when the function is off.
-
-#### Background
-Sets the background color of the button.
-
-## Mode: Scene Selection
-#### Function
-You can select one of these functions:
-* Visible Scenes - Display and control the scenes that are visible on the top of the screen
-* Any Scene - Display and control a scene by name
-
-#### View Function
-You can select one of these view functions:
-* View - View the selected scene
-* Activate - Activate the selected scene
-* View/Activate if viewed - If the scene is not currently viewed, view it. If it is currently viewed, activate it
-
-#### Display Name
-Toggles whether or not the button should display the scene's name
-
-#### Display Icon
-Toggles whether or not the button should display the scene's background image
-
-#### Scene Nr
-Only visible if 'Function' is set to 'Visible Scenes'.<br>
-Sets the scene to control, numbered from left to right as seen at the top of the Foundry screen, with the leftmost scene being 1.
-
-#### Scene Name
-Only visible if 'Function' is set to 'Any Scene'.<br>
-The name of the scene to control.
 
 #### On Color
 Sets the color of the ring that's shown on the button when the function is on.
