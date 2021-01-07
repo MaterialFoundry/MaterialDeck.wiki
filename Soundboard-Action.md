@@ -74,9 +74,7 @@ Sets the color of the ring that's shown on the button when the offset is set to 
 Sets the color of the ring that's shown on the button when the offset is set to the value set in the offset box.
 
 #### Background
-Sets the background color of the button. The icon needs to have transparent parts (so no jpeg).<br>
-You set the color using hexadecimal values, and it must start with '#'.<br>
-You could use a [color picker](https://htmlcolorcodes.com/color-picker/) to find the right hex value.
+Sets the background color of the button. The icon needs to have transparent parts (so no jpeg).
 
 ## Mode: Stop All Sounds
 Pressing this will stop all currently playing sounds
