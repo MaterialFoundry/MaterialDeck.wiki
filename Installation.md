@@ -1,7 +1,7 @@
 ### Installing the module
 1. In the configuration and setup screen, go to 'Add-on Modules'
 1. Click 'Install Module' at the bottom
-1. In the bottom, there's a textbox labeled 'Manifest URL', copy the following link into that:<br>
+1. Either search for the module and install like any other module, or in the bottom, there's a textbox labeled 'Manifest URL', copy the following link into that:<br>
 https://raw.githubusercontent.com/CDeenen/MaterialDeck/Master/module.json
 1. Click the 'Install' button
 
@@ -16,8 +16,7 @@ Currently, there is a profile for the normal and XL Stream Deck variants. You do
 1. Download the latest profile (ending with .streamDeckProfile) from [here](https://github.com/CDeenen/MaterialDeck_SD/releases)
 1. Double-click the file, this should load the profile into the Stream Deck software
 
-### Installing the server
-The server has only been tested on Windows and OSX
-1. Download the latest version [here](https://github.com/CDeenen/MaterialServer/releases)
+### Installing Material Server
+1. Download the latest version for your operating system [here](https://github.com/CDeenen/MaterialServer/releases)
 1. Extract the archive
 1. Double-click the file to start the server (needs to be done every time you want to use the module)
