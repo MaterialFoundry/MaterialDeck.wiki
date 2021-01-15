@@ -10,6 +10,9 @@ Material Deck is a big and complex module, and requires some setup. If you have 
 
 # Frequently Asked Questions
 ## I've installed the module, server and Stream Deck plugin, why doesn't it do anything?
+Is Material Server running?<br>
+Is the Stream Deck application running?<br>
+Did you either create or install a Stream Deck [plugin](https://github.com/CDeenen/MaterialDeck/wiki/Installation#installing-the-stream-deck-profile-optional)?<br>
 Did you enable the module in 'Manage Modules'?<br>
 Did you enable the module in the [module settings](https://github.com/CDeenen/MaterialDeck/wiki/Module-Setup)?
 
