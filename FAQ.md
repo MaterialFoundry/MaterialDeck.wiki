@@ -45,7 +45,7 @@ Currently, only the GM can use Material Deck. Support for players will be added 
 
 ## Does Material Deck work on Windows/OSX/Linus?
 #### Windows
-As far as I know, there are no reported issues with Windows 10
+There are no reported issues with Windows 10
 #### OSX
 Some users have reported issues. [This](https://github.com/CDeenen/MaterialDeck/issues/43) might solve your issue, otherwise, please [contact me](https://github.com/CDeenen/MaterialDeck#feedback).
 #### Linux
