@@ -14,9 +14,12 @@ I expect that the profile for the normal Stream Deck also works on Stream Deck M
 If you create a new profile, I'd appreciate it if you'd be willing to share it with the community. Just contact me on Discord (Cris#6864) or send me an email: cdeenen@outlook.com, and I'll add it to the github page.
 
 ## Instructions
+#### Setup
 * [Installation](https://github.com/CDeenen/MaterialDeck/wiki/Installation)
 * [Getting Started](https://github.com/CDeenen/MaterialDeck/wiki/Getting-Started)
 * [Module Setup](https://github.com/CDeenen/MaterialDeck/wiki/Module-Setup)
+#### Actions
+The pages below contain instructions for the actions available from within the Stream Deck plugin. It is recommended that you start with one of the default profiles that you can download [here](https://github.com/CDeenen/MaterialDeck_SD/releases). Using these instructions, you can customize your experience.
 * [Combat Tracker Action](https://github.com/CDeenen/MaterialDeck/wiki/Combat-Tracker-Action)
 * [External Module Action](https://github.com/CDeenen/MaterialDeck/wiki/External-Modules)
 * [Macro Action](https://github.com/CDeenen/MaterialDeck/wiki/Macro-Action)
@@ -26,6 +29,9 @@ If you create a new profile, I'd appreciate it if you'd be willing to share it w
 * [Scene Action](https://github.com/CDeenen/MaterialDeck/wiki/Scene-Action)
 * [Soundboard Action](https://github.com/CDeenen/MaterialDeck/wiki/Soundboard-Action)
 * [Token Action](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action)
+
+#### Frequently Asked Questions
+* [FAQ](https://github.com/CDeenen/MaterialDeck/wiki/FAQ)
 
 ## Known Issues
 [Click here](https://github.com/CDeenen/MaterialDeck/issues)
