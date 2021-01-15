@@ -1,12 +1,12 @@
 Material Deck is a big and complex module, and requires some setup. If you have any issues, please make sure you've thoroughly read and followed the [installation instructions](https://github.com/CDeenen/MaterialDeck/wiki/Installation) and [module settings instructions](https://github.com/CDeenen/MaterialDeck/wiki/Module-Setup).<br>
 
-* [What Stream Deck variants are supported?](what-stream-deck-variants-are-supported)
-* [What game systems are supported?](what-game-systems-are-supported)
-* [My game system is currently not supported, can I still use Material Deck?](
+* [What Stream Deck variants are supported?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#what-stream-deck-variants-are-supported)
+* [What game systems are supported?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#what-game-systems-are-supported)
+* [My game system is currently not supported, can I still use Material Deck?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#my-game-system-is-currently-not-supported-can-i-still-use-material-deck)
 * [Could you add support for [game system]?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#could-you-add-support-for-game-system)
 * [Could you add support for [module]?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#could-you-add-support-for-module)
 * [Does Material Deck work on Windows/OSX/Linus?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#does-material-deck-work-on-windowsosxlinus)
-* [Could you add support for [StreamPi](https://stream-pi.com/) or [Touch Portal](https://www.touch-portal.com/)?]
+* [Could you add support for [StreamPi](https://stream-pi.com/) or [Touch Portal](https://www.touch-portal.com/)?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#could-you-add-support-for-streampi-or-touch-portal)
 * [Does Material Deck work with hosting services such as the Forge?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#does-material-deck-work-with-hosting-services-such-as-the-forge)
 * [My server is secure (using SSL), will Material Deck work?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#my-server-is-secure-using-ssl-will-material-deck-work)
 * [How do I know if my server is secure?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#how-do-i-know-if-my-server-is-secure)
