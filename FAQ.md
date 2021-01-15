@@ -7,6 +7,7 @@ Material Deck is a big and complex module, and requires some setup. If you have 
 * [I get the error that Material Deck cannot connect to Material Server](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#i-get-the-error-that-material-deck-cannot-connect-to-material-server)
 * [Does Material Deck work on Windows/OSX/Linus?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#does-material-deck-work-on-windowsosxlinus)
 * [Material Server won't run and/or gives an error](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#material-server-wont-run-andor-gives-an-error)
+* [Is there any way I can support your work?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#is-there-any-way-i-can-support-your-work)
 
 # Frequently Asked Questions
 ## I've installed the module, server and Stream Deck plugin, why doesn't it do anything?
@@ -50,3 +51,6 @@ This could be due to various reasons.<br>
 Please make sure you've downloaded and installed all the [prerequisites](https://github.com/CDeenen/MaterialServer/blob/master/README.md#prerequisites)<br>
 If that didn't solve the issue, you can try running the server from the [source](https://github.com/CDeenen/MaterialServer/blob/master/README.md#running-from-the-source).<br>
 Please also contact me, so I can try to fix the issue in later releases.
+
+## Is there any way I can support your work?
+You could consider becoming a patron on the [Material Foundry](https://www.patreon.com/materialfoundry) Patreon page.
