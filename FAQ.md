@@ -13,6 +13,7 @@ Material Deck is a big and complex module, and requires some setup. If you have 
 * [I've installed the module, server and Stream Deck plugin, why doesn't it do anything?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#ive-installed-the-module-server-and-stream-deck-plugin-why-doesnt-it-do-anything)
 * [I get the error that Material Deck cannot connect to Material Server](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#i-get-the-error-that-material-deck-cannot-connect-to-material-server)
 * [Material Server won't run and/or gives an error](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#material-server-wont-run-andor-gives-an-error)
+* [Why does the Stream Deck update so slow?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#why-does-the-stream-deck-update-so-slow)
 * [Is there any way I can support your work?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#is-there-any-way-i-can-support-your-work)
 
 # Frequently Asked Questions
@@ -82,6 +83,10 @@ This could be due to various reasons.<br>
 Please make sure you've downloaded and installed all the [prerequisites](https://github.com/CDeenen/MaterialServer/blob/master/README.md#prerequisites)<br>
 If that didn't solve the issue, you can try running the server from the [source](https://github.com/CDeenen/MaterialServer/blob/master/README.md#running-from-the-source).<br>
 Please also [contact me](https://github.com/CDeenen/MaterialDeck#feedback), so I can try to fix the issue in later releases.
+
+## Why does the Stream Deck update so slow?
+The update speed depends on how powerful your computer is. Both the module and Stream Deck plugin need to do quite a lot of calculations in order to change the icons. Even on a decently powerful computer it can take a second to update all buttons.<br>
+You can try increasing the 'Image Buffer Size' in the module settings. This will allow the Stream Deck plugin to store previously sent images. This will prevent your computer from having to scale and convert the same image every time it has to be displayed. I have noticed a performance improvement of about 25%, but this will depend on the speed of your computer.
 
 ## Is there any way I can support your work?
 You could consider becoming a patron on the [Material Foundry](https://www.patreon.com/materialfoundry) Patreon page.
