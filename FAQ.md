@@ -5,6 +5,7 @@ Material Deck is a big and complex module, and requires some setup. If you have 
 * [My game system is currently not supported, can I still use Material Deck?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#my-game-system-is-currently-not-supported-can-i-still-use-material-deck)
 * [Could you add support for [game system]?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#could-you-add-support-for-game-system)
 * [Could you add support for [module]?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#could-you-add-support-for-module)
+* [Can players use Material Deck?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#can-players-use-material-deck)
 * [Does Material Deck work on Windows/OSX/Linus?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#does-material-deck-work-on-windowsosxlinus)
 * [Could you add support for StreamPi or Touch Portal?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#could-you-add-support-for-streampi-or-touch-portal)
 * [Does Material Deck work with hosting services such as the Forge?](https://github.com/CDeenen/MaterialDeck/wiki/FAQ#does-material-deck-work-with-hosting-services-such-as-the-forge)
@@ -38,6 +39,9 @@ Sure! Please [contact me](https://github.com/CDeenen/MaterialDeck#feedback).
 
 ## Could you add support for [module]?
 That depends on the module and what you want Material Deck to do. Please [contact me](https://github.com/CDeenen/MaterialDeck#feedback).
+
+## Can players use Material Deck?
+Currently, only the GM can use Material Deck. Support for players will be added at a later stage.
 
 ## Does Material Deck work on Windows/OSX/Linus?
 #### Windows
