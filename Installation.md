@@ -18,5 +18,6 @@ Currently, there is a profile for the normal and XL Stream Deck variants. You do
 
 ### Installing Material Server
 1. Download the latest version for your operating system [here](https://github.com/CDeenen/MaterialServer/releases)
+1. Download and install the [prerequisites](https://github.com/CDeenen/MaterialServer/blob/master/README.md#prerequisites)
 1. Extract the archive
 1. Double-click the file to start the server (needs to be done every time you want to use the module)
