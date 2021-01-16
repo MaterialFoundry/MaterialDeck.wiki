@@ -35,10 +35,10 @@ Most functions are system agnostic, with the exception of [Token Actions](https:
 If you're system isn't supported, I'd suggest you set the system to DnD5e. You can manually set up the stats using the [custom stats] function, and there's a chance that your systems uses the same conditions as DnD5e.
 
 ## Could you add support for [game system]?
-Sure! Please [contact me](https://github.com/CDeenen/MaterialDeck#feedback).
+Sure! Please [contact me](https://github.com/CDeenen/MaterialDeck#feedback) or open an [issue](https://github.com/CDeenen/MaterialDeck/issues).
 
 ## Could you add support for [module]?
-That depends on the module and what you want Material Deck to do. Please [contact me](https://github.com/CDeenen/MaterialDeck#feedback).
+That depends on the module and what you want Material Deck to do. Please [contact me](https://github.com/CDeenen/MaterialDeck#feedback) or open an [issue](https://github.com/CDeenen/MaterialDeck/issues).
 
 ## Can players use Material Deck?
 Currently, only the GM can use Material Deck. Support for players will be added at a later stage.
@@ -47,7 +47,7 @@ Currently, only the GM can use Material Deck. Support for players will be added 
 #### Windows
 There are no reported issues with Windows 10
 #### OSX
-Some users have reported issues. [This](https://github.com/CDeenen/MaterialDeck/issues/43) might solve your issue, otherwise, please [contact me](https://github.com/CDeenen/MaterialDeck#feedback).
+Some users have reported issues. [This](https://github.com/CDeenen/MaterialDeck/issues/43) might solve your issue, otherwise, please [contact me](https://github.com/CDeenen/MaterialDeck#feedback) or open an [issue](https://github.com/CDeenen/MaterialDeck/issues).
 #### Linux
 Elgato hasn't released an official Stream Deck application for Linux, however there is [streamdeck_ui](https://timothycrosley.com/project-7-streamdeck_ui). There is at least one user who has succesfully used that.
 
@@ -86,7 +86,7 @@ The only situation where it should be changed is if you're running Material Serv
 This could be due to various reasons.<br>
 Please make sure you've downloaded and installed all the [prerequisites](https://github.com/CDeenen/MaterialServer/blob/master/README.md#prerequisites)<br>
 If that didn't solve the issue, you can try running the server from the [source](https://github.com/CDeenen/MaterialServer/blob/master/README.md#running-from-the-source).<br>
-Please also [contact me](https://github.com/CDeenen/MaterialDeck#feedback), so I can try to fix the issue in later releases.
+Please also [contact me](https://github.com/CDeenen/MaterialDeck#feedback) or open an [issue](https://github.com/CDeenen/MaterialDeck/issues), so I can try to fix the issue in later releases.
 
 ## Why does the Stream Deck update so slow?
 The update speed depends on how powerful your computer is. Both the module and Stream Deck plugin need to do quite a lot of calculations in order to change the icons. Even on a decently powerful computer it can take a second to update all buttons.<br>
