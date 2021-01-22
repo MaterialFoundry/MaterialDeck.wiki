@@ -38,6 +38,6 @@ The module will only send the text itself to the SD. You can customize it furthe
 Many of the MD actions will assign icons to the buttons. Some have the option to specify whether you want to do this (such as the Playlist action), but in any case, it is possible to assign your own icon. You can do this by pressing the downward arrow on the icon box in the left part of the property inspector, or by right clicking the icon box. You'll have the option to set the icon from a file, creating a new icon (which redirects you to the [Stream Deck Key Creator](https://www.elgato.com/en/gaming/keycreator), or setting it back to the default icon.
 
 ### Changing the Default Icons
-Various actions have default icons assigned to them (such as the 'Playlist'action, when set to 'Stop All'). Besides changing the icon on a button-by-button basis, as described above, you can change the default icon. The icons are stored in the MD plugin folder.<br>
-In windows: %appdata%\Elgato\StreamDeck\Plugins\com.cdeenen.materialdeck.sdPlugin\action\images<br>
-In macOS: ~/Library/Application Support/com.elgato.StreamDeck/Plugins/com.cdeenen.materialdeck.sdPlugin/action/images
+Various actions have default icons assigned to them (such as the 'Playlist'action, when set to 'Stop All'). Besides changing the icon on a button-by-button basis, as described above, you can change the default icon. The icons are stored in the module folder on your Foundry server:<br>
+`/Data/modules/MaterialDeck/img`<br>
+These can be replaced by your own icons, simply make sure the format and name are the same.
