@@ -20,6 +20,7 @@ If you create a new profile, I'd appreciate it if you'd be willing to share it w
 * [Installation](https://github.com/CDeenen/MaterialDeck/wiki/Installation)
 * [Getting Started](https://github.com/CDeenen/MaterialDeck/wiki/Getting-Started)
 * [Module Setup](https://github.com/CDeenen/MaterialDeck/wiki/Module-Setup)
+* [Custom Icons](https://github.com/CDeenen/MaterialDeck/wiki/Custom-Icons)
 #### Actions
 The pages below contain instructions for the actions available from within the Stream Deck plugin. It is recommended that you start with one of the default profiles that you can download [here](https://github.com/CDeenen/MaterialDeck_SD/releases). Using these instructions, you can customize your experience.
 * [Combat Tracker Action](https://github.com/CDeenen/MaterialDeck/wiki/Combat-Tracker-Action)
