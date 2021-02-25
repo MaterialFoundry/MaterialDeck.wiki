@@ -128,5 +128,9 @@ Toggles whether or not the button should display the token's name.
 ### Display Icon
 Toggles whether or not the button should display the icon of the selected token.
 
+### Display Uses
+Requires [Illandril's Hotbar Uses](https://foundryvtt.com/packages/illandril-hotbar-uses/).<br>
+Allows you to display item uses, spell slots, or item count.
+
 ### Background
 Sets the background color. The icon needs to have transparent parts (so no jpeg).
