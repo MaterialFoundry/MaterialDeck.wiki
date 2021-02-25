@@ -49,7 +49,7 @@ Toggles whether or not the button should display the macro's name.
 Toggles whether or not the button should display the macro's icon.
 
 ### Display Uses
-Requires [Illandril's Hotbar Uses](https://foundryvtt.com/packages/illandril-hotbar-uses/).<br>
+Requires [Illandril's Hotbar Uses](https://foundryvtt.com/packages/illandril-hotbar-uses/) to be installed, it does not need to be active.<br>
 Allows you to display item uses, spell slots, or item count.
 
 #### Background
