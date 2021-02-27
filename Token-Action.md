@@ -1,4 +1,4 @@
-The token action gives you some options to display stats of the token that you have selected in Foundry, and can be set up to do some things when you press the button, for example center the view on that token, or open the token's character sheet.<br>
+The token action gives you some options to display stats of tokens in Foundry, and can be set up to do some things when you press the button, for example center the view on that token, or open the token's character sheet.<br>
 See the image below for an example on how to set up a token control screen. It has been taken from the provided example XL profile.
 
 ![](https://github.com/CDeenen/MaterialDeck/blob/Master/wiki/img/TokenControl.png)
@@ -15,10 +15,18 @@ Button functions in the top row, from left to right:
 * Display initiative
 
 # Configuration
-### Game Systems
+#### Game Systems
 The Stream Deck application automatically detects what game system you're using, as long as Foundry is running and connected. If not, it will default to DnD 5e.<br>
 System-specific options, such as the some 'stats' or 'on-click' options, can result in blank fields in the property inspector, when switching from a system that supports them to one that doesn't.<br>
 Currently 'DnD 5e', 'DnD 3.5e', 'Pathfinder 1e', 'Pathfinder 2e' and 'Shadow of the Demon Lord' are supported.<br>
+
+### Token
+The token drop-down box will allow you to set what token should be targeted for the button actions.
+* Selected Token: The currently selected token
+* Token Name: Specify the token name in the 'Name' box, it will display the first token with that name that Foundry can find
+* Actor Name: Specify the actor name in the 'Name' box, it will display the first token of that actor that Foundry can find
+* Token Id: Specify the token id in the 'Id' box, it will display the token with that id
+* Actor Id: Specify the actor id in the 'Id' box, it will display the first token of that actor that Foundry can find
 
 ### Stats
 You can select a stat to be displayed on the button (under the name, if 'Display Name' is selected).<br>
