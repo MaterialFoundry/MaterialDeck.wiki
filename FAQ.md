@@ -41,7 +41,7 @@ Sure! Please [contact me](https://github.com/CDeenen/MaterialDeck#feedback) or o
 That depends on the module and what you want Material Deck to do. Please [contact me](https://github.com/CDeenen/MaterialDeck#feedback) or open an [issue](https://github.com/CDeenen/MaterialDeck/issues).
 
 ## Can players use Material Deck?
-Currently, only the GM can use Material Deck. Support for players will be added at a later stage.
+Yes they can. They'll need to have a Stream Deck connected to their computer, and have Material Server running on that computer. The GM has a user permission configuration where he/she can determine what players can and cannot do.
 
 ## Does Material Deck work on Windows/OSX/Linus?
 #### Windows
