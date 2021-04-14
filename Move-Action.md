@@ -17,8 +17,11 @@ Move or zoom the canvas.<br>
 * Center - Center the canvas on the token, or on the canvas
 * All others - Set the movement or zoom direction
 
-### Mode: Selected Token
-Move or rotate the selected token.<br>
+### Mode: Token
+Move or rotate a token.<br>
+
+#### Token
+Select what token should be moved. This can be either the selected token, or a token or actor by name or id.
 
 #### Type
 * Move - Move the selected token
