@@ -40,6 +40,7 @@ Pressing the button will start or stop the combat, depending on the current stat
 Displays the current combat round and turn
 
 ### Other functions
+* End Turn - Ends the turn for the current combatant, if you are the owner of that combatant (allows players to end their turn, without being able to skip other people's turns)
 * Next Turn - Press to go to the next turn
 * Previous Turn - Press to go to the previous turn
 * Next Round - Press to go to the next round
