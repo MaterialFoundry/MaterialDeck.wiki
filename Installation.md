@@ -10,11 +10,14 @@ https://raw.githubusercontent.com/CDeenen/MaterialDeck/Master/module.json
 1. Download the latest plugin file (com.cdeenen.materialdeck.streamDeckPlugin) from [here](https://github.com/CDeenen/MaterialDeck_SD/releases)
 1. Double-click the file, this should open the Stream Deck software
 1. Press 'Install' in the pop-up
+1. If that doesn't work, download the source code from [here](https://github.com/CDeenen/MaterialDeck_SD), copy the 'com.cdeenen.materialdeck.sdPlugin' folder (in the Plugin folder) to `%appdata%\Elgato\StreamDeck\Plugins\` (Windows) or `~/Library/Application Support/com.elgato.StreamDeck/Plugins/` (OSX). Then restart the software.
 
 ### Installing the Stream Deck profile (optional)
-Currently, there is a profile for the normal and XL Stream Deck variants. You don't have to use these profiles, but they can serve as an example.
+Currently, there are profiles for the normal and XL Stream Deck variants, for both players (with '_player' in the file name) and DMs. Additionally theres the 'MaterialDeck-Kruvek' profile for the normal Stream Deck that was made by a user and might be worth giving a try.<br>
+You don't have to use these profiles, but they can serve as an example.
 1. Download the latest profile (ending with .streamDeckProfile) from [here](https://github.com/CDeenen/MaterialDeck_SD/releases)
 1. Double-click the file, this should load the profile into the Stream Deck software
+1. Alternatively, if that doesn't work, you can press the down arrow next to the current profile name, click 'Edit Profiles', click the down arrow at the bottom and select 'Import' and then navigate to the profile
 
 ### Installing Material Server
 1. Download the latest version for your operating system [here](https://github.com/CDeenen/MaterialServer/releases)
