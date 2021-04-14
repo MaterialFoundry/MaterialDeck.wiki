@@ -20,4 +20,5 @@ Currently, there is a profile for the normal and XL Stream Deck variants. You do
 1. Download the latest version for your operating system [here](https://github.com/CDeenen/MaterialServer/releases)
 1. Download and install the [prerequisites](https://github.com/CDeenen/MaterialServer/blob/master/README.md#prerequisites)
 1. Extract the archive
-1. Double-click the file to start the server (needs to be done every time you want to use the module)
+1. Double-click the MasterialServer-[OS] file to start the server (needs to be done every time you want to use the module)
+This generally works for Windows, but you might run into issues with MacOS or Linux. Please look [here](https://github.com/CDeenen/MaterialServer/blob/master/README.md#starting-the-app) for more information
