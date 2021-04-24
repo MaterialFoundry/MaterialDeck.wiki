@@ -20,6 +20,7 @@ You don't have to use these profiles, but they can serve as an example.
 1. Alternatively, if that doesn't work, you can press the down arrow next to the current profile name, click 'Edit Profiles', click the down arrow at the bottom and select 'Import' and then navigate to the profile
 
 ### Installing Material Server
+Material Server should be installed on the same computer that you have the Stream Deck connected to.
 1. Download the latest version for your operating system [here](https://github.com/CDeenen/MaterialServer/releases)
 1. Download and install the [prerequisites](https://github.com/CDeenen/MaterialServer/blob/master/README.md#prerequisites)
 1. Extract the archive
