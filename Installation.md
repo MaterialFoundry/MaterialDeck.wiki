@@ -6,11 +6,26 @@ https://raw.githubusercontent.com/CDeenen/MaterialDeck/Master/module.json
 1. Click the 'Install' button
 
 ### Installing the Stream Deck plugin
-1. Download and install the [Stream Deck software](https://www.elgato.com/en/gaming/downloads)
+You first have to download and install the [Stream Deck software](https://www.elgato.com/en/gaming/downloads)
+You can then get the plugin either from the Stream Deck store, or install it manually
+
+#### Stream Deck Store
+1. Open the Stream Deck application
+1. Press 'More Actions' in the lower right
+1. Search (top right) or scroll to find Material Deck
+1. Press the 'Install' button
+
+When there's an update for the plugin, an 'Update' button will appear here
+
+#### Manually
 1. Download the latest plugin file (com.cdeenen.materialdeck.streamDeckPlugin) from [here](https://github.com/CDeenen/MaterialDeck_SD/releases)
 1. Double-click the file, this should open the Stream Deck software
 1. Press 'Install' in the pop-up
-1. If that doesn't work, download the source code from [here](https://github.com/CDeenen/MaterialDeck_SD), copy the 'com.cdeenen.materialdeck.sdPlugin' folder (in the Plugin folder) to `%appdata%\Elgato\StreamDeck\Plugins\` (Windows) or `~/Library/Application Support/com.elgato.StreamDeck/Plugins/` (OSX). Then restart the software.
+
+If that doesn't work, you can try the following:
+1. Download the source code from [here](https://github.com/CDeenen/MaterialDeck_SD)
+1. Copy the 'com.cdeenen.materialdeck.sdPlugin' folder (in the Plugin folder) to `%appdata%\Elgato\StreamDeck\Plugins\` (Windows) or `~/Library/Application Support/com.elgato.StreamDeck/Plugins/` (OSX)
+1. Restart the Stream Deck application.
 
 ### Installing the Stream Deck profile (optional)
 Currently, there are profiles for the normal and XL Stream Deck variants, for both players (with '_player' in the file name) and DMs. Additionally theres the 'MaterialDeck-Kruvek' profile for the normal Stream Deck that was made by a user and might be worth giving a try.<br>
