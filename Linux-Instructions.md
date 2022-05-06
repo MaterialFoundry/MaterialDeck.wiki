@@ -15,8 +15,9 @@ On Linux:
 3. [Install the Windows 10 virtual machine](https://www.extremetech.com/computing/198427-how-to-install-windows-10-in-a-virtual-machine)
 > Tip 1: You don't have to fill in a product key during installation, you can skip it and do that later.<br>
 > Tip 2: Annoyingly, Microsoft wants you to log into a Microsoft account during installation, but you can bypass it by temporarily disconnecting from the internet, this will create a local account instead
-4. When installed, start the virtual machine
-5. Connect the Stream Deck to your computer and configure VirtualBox to connect it to Windows: 'Devices' => 'USB' => select the Stream Deck
+4. Go into the virtual machine settings => Network => set 'Attached to' to 'Bridged Adapter'
+5. Start the virtual machine
+6. Connect the Stream Deck to your computer and configure VirtualBox to connect it to Windows: 'Devices' => 'USB' => select the Stream Deck
 
 On the Windows virtual machine:
 1. Download and install the [Stream Deck application](https://www.elgato.com/en/downloads)
