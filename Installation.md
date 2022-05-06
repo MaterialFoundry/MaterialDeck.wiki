@@ -1,3 +1,7 @@
+### Introduction
+This page contains installation instructions for Windows and OSX.<br>
+Because the Stream Deck application is not available for Linux, you'll have to run a virtual machine to get it to work. There's separate instructions for Linux users [here](https://github.com/CDeenen/MaterialDeck/wiki/Linux-Instructions).
+
 ### Installing the module
 1. In the configuration and setup screen, go to 'Add-on Modules'
 1. Click 'Install Module' at the bottom
