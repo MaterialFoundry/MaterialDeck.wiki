@@ -6,7 +6,7 @@ If you happen to find a better way to do this, please let me know.
 
 ## Important Notes
 Having to run a virtual Windows 10 is not exactly resource efficient, so performance might suffer.<br>
-Currently this only works for unsecured Foundry servers, this is a limitation that I could make a workaround for, if there's interest in it.
+Currently this only works for unsecured Foundry servers, this is a limitation that I could make a workaround for.
 
 ## Installation
 On Linux:
