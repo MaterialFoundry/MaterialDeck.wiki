@@ -19,19 +19,19 @@ The Stream Deck application automatically detects what game system you're using,
 System-specific options, such as the some 'stats' or 'on-click' options, can result in blank fields in the property inspector, when switching from a system that supports them to one that doesn't.<br>
 Currently 'DnD 5e', 'DnD 3.5e', 'Pathfinder 1e', 'Pathfinder 2e', 'Shadow of the Demon Lord', 'Forbidden Lands', 'Starfinder', and 'Warhammer Fantasy Roleplay 4e' are supported.<br>
 
-<ul>
-  <li><b></b>: </li>
-</ul>
-
 <h1>Overview</h1>
 
-* [Token Selection](placeholder)
-* [Mode](placeholder)
-  * [Token Mode](placeholder)
-    * [Stats](placeholder)
-    * [On Click](placeholder)
-  * [Inventory, Features & Spellbook Modes](placeholder)
-  * [Offsets](placeholder)
+* [Token Selection](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action#token-selection)
+* [Mode](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action#mode)
+  * [Token Mode](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action#token-mode)
+    * [Stats](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action#stats)
+      * [Custom Stats](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action#custom-stats)
+    * [On Click](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action#on-click)
+      * [Custom On Click](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action#custom-on-click)
+      * [Set Vision & Light](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action#set-vision--light)
+      * [Set Token Wildcard Image](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action#set-token-wildcard-image)
+  * [Inventory, Features & Spellbook Modes](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action#inventory-features--spellbook-modes)
+  * [Offsets](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action#offsets)
 * [Icon, Name & Background](placeholder)
 
 <h1>Token Selection</h1>
