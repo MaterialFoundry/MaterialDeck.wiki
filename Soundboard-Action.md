@@ -35,7 +35,7 @@ This sets the playback mode, you can select from:
 * Hold - Play the sound as long as the button is held down
 
 ### Volume
-The playback volume of the sound. The final playback volume is also determined by the Interface Volume slider in Foundry's 'Audio Playlists' tab.
+The playback volume of the sound. The final playback volume is also determined by the Ambient Volume slider in Foundry's 'Audio Playlists' tab.
 
 ![](https://github.com/CDeenen/MaterialDeck/blob/Master/wiki/img/SoundboardConfig.png)
 
