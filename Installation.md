@@ -14,6 +14,7 @@ You first have to download and install the [Stream Deck software](https://www.el
 You can then get the plugin either from the Stream Deck store, or install it manually
 
 #### Stream Deck Store
+**At this point in time you should not get the plugin from the store**
 1. Open the Stream Deck application
 1. Press 'More Actions' in the lower right
 1. Search (top right) or scroll to find Material Deck
@@ -22,7 +23,7 @@ You can then get the plugin either from the Stream Deck store, or install it man
 When there's an update for the plugin, an 'Update' button will appear here
 
 #### Manually
-1. Download the latest plugin file (com.cdeenen.materialdeck.streamDeckPlugin) from [here](https://github.com/CDeenen/MaterialDeck_SD/releases)
+1. Download the latest plugin file (com.cdeenen.materialdeck.streamDeckPlugin) from [here](https://github.com/CDeenen/MaterialDeck_SD/releases) or get it from the Download Utility in the Foundry module (in the [module settings](https://github.com/CDeenen/MaterialDeck/wiki/Module-Setup))
 1. Double-click the file, this should open the Stream Deck software
 1. Press 'Install' in the pop-up
 
@@ -46,3 +47,5 @@ Material Server should be installed on the same computer that you have the Strea
 1. Double-click the MasterialServer-[OS] file to start the server (needs to be done every time you want to use the module)
 
 This generally works for Windows, but you might run into issues with MacOS or Linux. Please look [here](https://github.com/CDeenen/MaterialServer/blob/master/README.md#starting-the-app) for more information
+
+**Some browsers, such as Brave, have a built-in adblocker that may prevent Foundry from connecting to Material Server. If you run into connection issues, try disabling the adblocker (in brave: press the lion icon, and set the shields to 'down'), or use another browser like Chrome or Firefox.**
