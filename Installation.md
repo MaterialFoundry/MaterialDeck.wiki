@@ -10,21 +10,10 @@ https://raw.githubusercontent.com/CDeenen/MaterialDeck/Master/module.json
 1. Click the 'Install' button
 
 ### Installing the Stream Deck plugin
-You first have to download and install the [Stream Deck software](https://www.elgato.com/en/gaming/downloads)
-You can then get the plugin either from the Stream Deck store, or install it manually
+You first have to download and install the [Stream Deck software](https://www.elgato.com/en/gaming/downloads), you can then install the plugin:
 
-#### Stream Deck Store
-**At this point in time you should not get the plugin from the store**
-1. Open the Stream Deck application
-1. Press 'More Actions' in the lower right
-1. Search (top right) or scroll to find Material Deck
-1. Press the 'Install' button
-
-When there's an update for the plugin, an 'Update' button will appear here
-
-#### Manually
 1. Download the latest plugin file (com.cdeenen.materialdeck.streamDeckPlugin) from [here](https://github.com/CDeenen/MaterialDeck_SD/releases) or get it from the Download Utility in the Foundry module (in the [module settings](https://github.com/CDeenen/MaterialDeck/wiki/Module-Setup))
-1. Double-click the file, this should open the Stream Deck software
+1. Double-click the file, this should open the Stream Deck software if it's not open yet
 1. Press 'Install' in the pop-up
 
 If that doesn't work, you can try the following:
@@ -32,7 +21,7 @@ If that doesn't work, you can try the following:
 1. Copy the 'com.cdeenen.materialdeck.sdPlugin' folder (in the Plugin folder) to `%appdata%\Elgato\StreamDeck\Plugins\` (Windows) or `~/Library/Application Support/com.elgato.StreamDeck/Plugins/` (OSX)
 1. Restart the Stream Deck application.
 
-### Installing the Stream Deck profile (optional)
+### Installing a Stream Deck profile (optional)
 Currently, there are profiles for the normal and XL Stream Deck variants, for both players (with '_player' in the file name) and DMs. Additionally theres the 'MaterialDeck-Kruvek' profile for the normal Stream Deck that was made by a user and might be worth giving a try.<br>
 You don't have to use these profiles, but they can serve as an example.
 1. Download the latest profile (ending with .streamDeckProfile) from [here](https://github.com/CDeenen/MaterialDeck_SD/releases)
