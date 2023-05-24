@@ -202,6 +202,13 @@ With 'Wildcard Image' you select what you want the button to do.<br>If it is set
 If you set 'Wildcard Image' to 'Set Image', it will set the image to the n'th image of the list, where 'n' is set using the 'Value' input box.<br>
 By setting 'Wildcard Image' to 'Offset', you can offset the selected image by 'Value'. So if on one button you have 'Wildcard Image' set to 'Set Image' and 'Value' set to n, after pressing the button set to 'Offset', n will be n plus the offset value.
 
+<h4>Toggle Condition</h4>
+Select a condition and toggle it on or off with the button. The 'Remove All' option removes all conditions from the token.<br>
+Some systems also give you the option to increase or decrease the condition.
+
+<h4>Toggle CUB Condition</h4>
+The <a href="https://github.com/death-save/combat-utility-belt">Combat Utility Belt</a> module gives you greater flexibility when it comes to conditions, such as adding custom conditions. To toggle one of these conditions, fill in the name of the condition in the 'Condition Name' field.
+
 <h2>Inventory, Features & Spellbook Modes</h2>
 The 'Inventory', 'Features' and 'Spellbook' modes all function similarly, where they allow you to display (and roll) an item, feature or spell from the token.
 
