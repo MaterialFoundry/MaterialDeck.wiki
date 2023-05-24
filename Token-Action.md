@@ -77,6 +77,15 @@ The Token Action has multiple modes to select from:
 <h2>Token Mode</h2>
 The Token mode can be used to display stats of a token or actor, such as its hit points, armor class or ability scores. You can configure the stats to display, and what to do when you click the button.
 
+<h3>Prepend Title</h3>
+Material Deck gives you the option to display text on the Stream Deck buttons, for example the statistics like HP. If 'Display Name' has been selected, the name of the token will always be displayed first followed by the selected statistic, for example:
+
+`Akra 4/9`
+Where 'Akra' is the token name and '4/9' is the current and max HP.<br>
+Using the 'Prepend Title' field, you can add some text before the statistic. So if you were to fill in 
+`HP: `, the resulting text would be:
+`Akra HP: 4/9`
+
 <h3>Stats</h3>
 With the 'Stats' dropdown menu, you can select what to display on the button. The text that will be displayed on the button will take the following form:<br>
 
