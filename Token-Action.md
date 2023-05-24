@@ -87,14 +87,9 @@ Using the 'Prepend Title' field, you can add some text before the statistic. So 
 `Akra HP: 4/9`
 
 <h3>Stats</h3>
-With the 'Stats' dropdown menu, you can select what to display on the button. The text that will be displayed on the button will take the following form:<br>
+With the 'Stats' dropdown menu, you can select what to display on the button. 
 
-"`token/actor name` `prepend title` `stat`"<br>
-Where the token/actor name is only displayed if 'Display Name' is checked.
-Normally, the 'Stat' option only displays a value. You can use 'Prepend Title' to add some extra information. For example, by filling in `HP: ` in the 'Prepend Title' field, and set 'Stat' to HP, you will get something like:<br>
-"HP: 10/20"
-
-The stats that are available will depend on the game system, and will usually include the most important stats of that system. Other stats, that are not available can be added using the 'Custom' option.
+The stats that are available will depend on the game system, and will usually include the most important stats of that system. Other stats that are not available can be added using the 'Custom' option.
 
 <h4>Custom Stats</h4>
 By selecting 'Custom', you can enter a formula to get any stat from a token by filling in the path the the desired stat (from the token object).<br>
