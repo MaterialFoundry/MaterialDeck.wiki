@@ -210,11 +210,13 @@ Some systems also give you the option to increase or decrease the condition.
 The <a href="https://github.com/death-save/combat-utility-belt">Combat Utility Belt</a> module gives you greater flexibility when it comes to conditions, such as adding custom conditions. To toggle one of these conditions, fill in the name of the condition in the 'Condition Name' field.
 
 <h4>Dice Roll</h4>
-Select a roll and roll it by pressing the button. The type of rolls and roll modes depend on the system.
+Select a roll and roll it by pressing the button. The type of rolls and roll modes depend on the system.<br>
+Usually you can select abilities, saves and skills.
 
-<h5>Roll Mode<h5>
+<h5>Roll Mode</h5>
 The types of roll modes available depend on the system. <br>
 For example, for dnd5e, you have the following options:
+
 1. Default: Rolls as is default in Foundry, opening a dialog box for further selection
 1. Normal Roll: Roll normally (no advantage or disadvantage), skip the dialog box
 1. Advantage: Roll with advantage, skip the dialog box
