@@ -257,6 +257,15 @@ Set the offset using the 'Offset' field. Everytime you press the button, the off
 <h3>Display Item Offset</h3>
 Display the current offset on the Stream Deck.
 
+<h5>Prepend Title</h5>
+Add text in front of the item offset value.
+
+<h3>On Color</h3>
+Sets the color of the ring that's shown on the button when the offset is set to the value set in the offset box.
+
+<h3>Off Color</h3>
+Sets the color of the ring that's shown on the button when the offset is set to the value set in the offset box.
+
 <h1>Icon, Name & Background</h1>
 
 <h3>Icon</h3>
