@@ -40,7 +40,7 @@ Sets the color of the ring that's shown on the button when the selected scene is
 Sets the color of the ring that's shown on the button when the selected scene is active.
 
 ### Off Color
-Sets the color of the ring that's shown on the button when the selected scene is not active.
+Sets the color of the ring that's shown on the button when the selected scene is not active or open.
 
 ### Background
 Sets the background color of the button.
