@@ -181,7 +181,7 @@ Displays the roll options in chat (Foundry default).
 Roll a 'to hit' dice, chat options are skipped.
 
 #### Damage/Critial Damage/Versatile Damage/Versatile Critical Damage/Other Formula
-Roll a damage roll using the selected damage dice, chat options are skipped.
+Roll a damage roll using the selected damage type, chat options are skipped.
 
 ## Mode: Set Roll Sharing Mode
 Sets how rolls are shared.
