@@ -122,19 +122,19 @@ Opens a sidebar tab.
 Select what sidebar to open
 
 #### Pop Out
-Checking this will pop out the sidebar tab in a separate window. This does not work for the chat.
+Checking this will pop out the sidebar tab in a separate window.
 
 #### Display Name
-Toggles whether or not the button should display the name.
+Toggles whether or not the button should display the name of the sidebar tab.
 
 #### Display Icon
-Toggles whether or not the button should display the icon.
+Toggles whether or not the button should display the icon of the sidebar tab.
 
 #### On Color
-Sets the color of the ring that's shown on the button when the targeted setting/function is open or active.
+Sets the color of the ring that's shown on the button when the targeted sidebar tab is open.
 
 #### Off Color
-Sets the color of the ring that's shown on the button when the targeted setting/function is closed or inactive.
+Sets the color of the ring that's shown on the button when the targeted sidebar tab is closed.
 
 #### Background
 Sets the background color of the button.
