@@ -110,16 +110,16 @@ You can select one of these functions:
 Name of the roll table. Must be exact and is case sensitive.
 
 #### Display Name
-Display the name of the roll table
+Display the name of the roll table.
 
 #### Display Icon
-Display the icon of the roll table
+Display the icon of the roll table.
 
 ## Mode: Open Sidebar Tab
 Opens a sidebar tab.
 
 #### Sidebar
-Select what sidebar to open
+Select what sidebar to open.
 
 #### Pop Out
 Checking this will pop out the sidebar tab in a separate window.
@@ -130,11 +130,38 @@ Toggles whether or not the button should display the name of the sidebar tab.
 #### Display Icon
 Toggles whether or not the button should display the icon of the sidebar tab.
 
-#### On Color
-Sets the color of the ring that's shown on the button when the targeted sidebar tab is open.
+## Mode: Open Compendium Pack
+Opens a compendium pack.
 
-#### Off Color
-Sets the color of the ring that's shown on the button when the targeted sidebar tab is closed.
+#### Name
+Name of the compendium pack. Must be exact and is case sensitive.
 
-#### Background
+#### Display Name
+Display the name of the compendium pack.
+
+## Mode: Open Journal
+Opens a journal entry.
+
+#### Name
+Name of the journal entry. Must be exact and is case sensitive.
+
+#### Display Name
+Display the name of the journal entry.
+
+## Mode: Send Chat Message
+Sends a chat message.
+
+#### Message
+The message to send.
+
+
+
+
+### On Color
+Sets the color of the ring that's shown on the button when the targeted function or setting is open or active.
+
+### Off Color
+Sets the color of the ring that's shown on the button when the targeted function or setting is closed or inactive.
+
+### Background
 Sets the background color of the button.
