@@ -53,6 +53,9 @@ Set an absolute offset. For example: setting it to 3 will always add 3 to the co
 #### Type: Relative Offset
 Set a relative offset. For example: setting it to 1 will add 1 to the current offset.
 
+#### Display Offset
+Display the current offset on the Stream Deck button.
+
 ### Control: All other controls
 #### Tool
 Selects the tool to control
