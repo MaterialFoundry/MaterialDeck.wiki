@@ -187,11 +187,11 @@ Roll a damage roll using the selected damage dice, chat options are skipped.
 Sets how rolls are shared.
 
 
-### On Color
+## On Color
 Sets the color of the ring that's shown on the button when the targeted function or setting is open or active.
 
-### Off Color
+## Off Color
 Sets the color of the ring that's shown on the button when the targeted function or setting is closed or inactive.
 
-### Background
+## Background
 Sets the background color of the button.
