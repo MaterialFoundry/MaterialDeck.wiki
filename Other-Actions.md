@@ -94,6 +94,9 @@ You can select one of these functions:
 The roll formula. This follow the standard Foundry formula. For example:
 `1d20 + 7`
 
+#### Display Formula
+Display the formula on the Stream Deck
+
 ## Mode: Roll Tables
 Open or roll from a roll table.
 
