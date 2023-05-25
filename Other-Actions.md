@@ -154,7 +154,37 @@ Sends a chat message.
 #### Message
 The message to send.
 
+## Mode: Token Roll Modes
+Select a roll mode for all token rolls (ability checks, saves, skill checks, weapon attacks, etc).
+The roll mode is a toggle for the next roll. Only one mode can be active at the same time. By adding multiple buttons with different modes you can quickly toggle between the modes. The mode automatically resets to 'Normal' after a roll with advantage or disadvantage.
 
+#### Dialog Box
+Opens a dialog box with further options (Foundry default). 
+
+#### Normal
+Roll normally, skip the dialog box
+
+#### Advantage
+Roll with advantage, skip the dialog box
+
+#### Disadvantage
+Roll with disadvantage, skip the dialog box
+
+## Mode: Attack Roll Modes
+Select a roll mode for all attack rolls (to hit, damage, critical damage, etc).
+The roll mode is a toggle for the next rolls. Only one mode can be active at the same time. By adding multiple buttons with different modes you can quickly toggle between the modes.
+
+#### Chat
+Displays the roll options in chat (Foundry default). 
+
+#### To Hit
+Roll a 'to hit' dice, chat options are skipped.
+
+#### Damage/Critial Damage/Versatile Damage/Versatile Critical Damage/Other Formula
+Roll a damage roll using the selected damage dice, chat options are skipped.
+
+## Mode: Set Roll Sharing Mode
+Sets how rolls are shared.
 
 
 ### On Color
