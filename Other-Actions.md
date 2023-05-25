@@ -1,14 +1,20 @@
 With the Other Actions action, you can do various things.
 
+## Mode
 You can select one of these modes:
 * Pause Game - Pause or resume the game
+* Move Canvas - Pan or zoom the canvas
 * Control Buttons - Toggle control buttons (the ones on the left of the screen)
 * Darkness Control - Control or display the scene darkness level
+* Roll Dice - Roll a dice
 * Roll Tables - Open or roll roll tables
 * Open Sidebar Tab - Open one of the sidebar tabs, with the option to pop it out
 * Open Compendium Pack - Open a compendium pack
 * Open Journal - Open a journal entry
 * Send Chat Message - Send a chat message
+* Token Roll Modes - Toggle roll mode for token rolls (normal, advantage, disadvantage)
+* Attack Roll Modes - Toggle attack roll mode for weapon rolls (to hit, damage, critical, etc)
+* Set Roll Sharing Mode - Toggle how roll results are shared (public, private GM, blind GM, self)
 
 # Configuration
 ## Mode: Pause Game
