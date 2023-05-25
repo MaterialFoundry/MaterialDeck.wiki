@@ -91,7 +91,7 @@ You can select one of these functions:
 * Display on Stream Deck - Display result on Stream Deck
 
 #### Formula
-The roll formula. This follow the standard Foundry formula. For example:
+The roll formula. For example:
 `1d20 + 7`
 
 #### Display Formula
@@ -105,6 +105,15 @@ You can select one of these functions:
 * Open - Open the specified roll table
 * Public Roll - Roll publicly from the specified roll table
 * Private Roll - Roll privately from the specified roll table
+
+#### Name
+Name of the roll table. Must be exact and is case sensitive.
+
+#### Display Name
+Display the name of the roll table
+
+#### Display Icon
+Display the icon of the roll table
 
 ## Mode: Open Sidebar Tab
 Opens a sidebar tab.
