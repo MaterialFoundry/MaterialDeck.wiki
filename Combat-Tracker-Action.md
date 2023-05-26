@@ -46,5 +46,8 @@ Displays the current combat round and turn
 * Next Round - Press to go to the next round
 * Previous Round - Press to go to the previous round
 
+#### Select Combatant
+Select the next combatant after pressing the button.
+
 ### Background
 Sets the background color. The icon needs to have transparent parts (so no jpeg).
