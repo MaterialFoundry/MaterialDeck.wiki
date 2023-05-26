@@ -24,6 +24,33 @@ Display information of combatants in the combat tracker. When the mode is set to
 ### Combatant Nr - Combatants Mode Only
 Set the number in the combat tracker of the token you want to display. So the first token in the combat tracker would be nr 1, the second nr 2, etc
 
+### Disposition Filter
+The disposition filter allow you to filter out combatants to be displayed based on their disposition. There are 3 options:
+* All Tokens: Display all combatants
+* Friendly & Neutral Tokens: Display only friendly and neutral combatants
+* Only Friendly Tokens: Display only friendly combatants
+
+#### Mode
+Choose what to do with filtered out combatants:
+* Remove: Remove combatant from the Stream Deck combat tracker
+* Black Button: Blacken out button
+* Mystery Man: Display the Foundry 'Mystery Man'
+* Only Hide Name: Display normal icon but hide the name
+
+### Visibility Filter
+The visibility filter allow you to filter out combatants to be displayed based on their visibility. There are 4 options:
+* Don't Hide Invisible Tokens
+* Hide Hostile Invisible Tokens
+* Hide Hostile and Neutral Invisible Tokens
+* Hide All Invisible Tokens
+
+#### Mode
+Choose what to do with filtered out combatants:
+* Remove: Remove combatant from the Stream Deck combat tracker
+* Black Button: Blacken out button
+* Mystery Man: Display the Foundry 'Mystery Man'
+* Only Hide Name: Display normal icon but hide the name
+
 ### Other Settings
 All other settings are similar to the [Token Action](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action#configuration).
 
