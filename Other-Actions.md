@@ -189,11 +189,17 @@ Sets how rolls are shared.
 
 ## Mode: Global Volume Controls
 
+#### Type
+Select the volume you want to change: 'Playlists', 'Ambient', or 'Interface'.
+
 #### Mode
-Select to either increase/decrease the volume or set it to a specific value
+Select to either increase/decrease the volume or set it to a specific value.
 
 #### Value
 The value to increase/decrease the volume with or the specific value to set the volume to.
+
+#### Display Value
+Select to display the current volume on the Stream Deck.
 
 ## On Color
 Sets the color of the ring that's shown on the button when the targeted function or setting is open or active.
