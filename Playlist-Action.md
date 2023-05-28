@@ -59,8 +59,16 @@ Play or stop a playlist/track.
 #### Playlist/Track Nr
 Sets the playlist or track number to control with this button. The playlist number corresponds with the number in the 'Playlist Configuration' in the module settings, the track number corresponds with the order of the track in the playlist (as seen in Foundry's playlist).
 
+### Type: Increase Decrease Track Volume/Set Volume
+With these functions you can set the volume of the selected track.
+
+#### Volume The desired volume (change).
+
+#### Display Volume
+Toggles whether or not the button should display the track's volume.
+
 #### Display Name
-Toggles whether or not the button should display the token's name.
+Toggles whether or not the button should display the playlist/track name.
 
 #### On Color
 Sets the color of the ring that's shown on the button when the playlist/track is playing.
