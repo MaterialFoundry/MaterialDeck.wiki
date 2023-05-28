@@ -62,7 +62,8 @@ Sets the playlist or track number to control with this button. The playlist numb
 ### Type: Increase Decrease Track Volume/Set Volume
 With these functions you can set the volume of the selected track.
 
-#### Volume The desired volume (change).
+#### Volume 
+The desired volume (if set to 'Set Volume') or change in volume (if set to 'Increase/Decrease Volume').
 
 #### Display Volume
 Toggles whether or not the button should display the track's volume.
