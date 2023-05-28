@@ -189,10 +189,10 @@ Sets how rolls are shared.
 
 ## Mode: Global Volume Controls
 
-#### Function
+#### Mode
 Select to either increase/decrease the volume or set it to a specific value
 
-#### Mode
+#### Value
 The value to increase/decrease the volume with or the specific value to set the volume to.
 
 ## On Color
