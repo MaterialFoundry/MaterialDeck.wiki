@@ -15,6 +15,7 @@ You can select one of these modes:
 * Token Roll Modes - Toggle roll mode for token rolls (normal, advantage, disadvantage)
 * Attack Roll Modes - Toggle attack roll mode for weapon rolls (to hit, damage, critical, etc)
 * Set Roll Sharing Mode - Toggle how roll results are shared (public, private GM, blind GM, self)
+* Global Vlume Controls - Change the volume of playlists, ambient and interface sounds
 
 # Configuration
 ## Mode: Pause Game
@@ -186,6 +187,13 @@ Roll a damage roll using the selected damage type, chat options are skipped.
 ## Mode: Set Roll Sharing Mode
 Sets how rolls are shared.
 
+## Mode: Global Volume Controls
+
+#### Function
+Select to either increase/decrease the volume or set it to a specific value
+
+#### Mode
+The value to increase/decrease the volume with or the specific value to set the volume to.
 
 ## On Color
 Sets the color of the ring that's shown on the button when the targeted function or setting is open or active.
