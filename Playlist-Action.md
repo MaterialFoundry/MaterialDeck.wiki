@@ -65,19 +65,19 @@ With these functions you can set the volume of the selected track.
 #### Volume 
 The desired volume (if set to 'Set Volume') or change in volume (if set to 'Increase/Decrease Volume').
 
-#### Display Volume
-Toggles whether or not the button should display the track's volume.
+### Display Volume
+('Mode' set to 'Track' only) Toggles whether or not the button should display the track's volume.
 
-#### Display Name
+### Display Name
 Toggles whether or not the button should display the playlist/track name.
 
-#### On Color
+### On Color
 Sets the color of the ring that's shown on the button when the playlist/track is playing.
 
-#### Off Color
+### Off Color
 Sets the color of the ring that's shown on the button when the playlist/track is not playing.
 
-#### Background
+### Background
 Sets the background color of the button.
 
 ### Type: Relative/Absolute Offset
