@@ -32,6 +32,7 @@ The pages below contain instructions for the actions available from within the S
 * [Scene Action](https://github.com/CDeenen/MaterialDeck/wiki/Scene-Action)
 * [Soundboard Action](https://github.com/CDeenen/MaterialDeck/wiki/Soundboard-Action)
 * [Token Action](https://github.com/CDeenen/MaterialDeck/wiki/Token-Action)
+* [Custom Action](https://github.com/MaterialFoundry/MaterialDeck/wiki/Custom-Action)
 
 #### Frequently Asked Questions
 * [FAQ](https://github.com/CDeenen/MaterialDeck/wiki/FAQ)
