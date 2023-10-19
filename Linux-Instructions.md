@@ -25,13 +25,13 @@ On the Windows virtual machine:
 2. When the application opens, if all went well, the Stream Deck should connect to it (it'll display all black keys except for the default 'welcome' action). If that doesn't happen, you might have to configure VirtualBox to use USB2.0 or 3.0 (In the virtual machine settings: 'USB' => select 2.0 or 3.0. You might have to restart the virtual machine)
 3. Download and install the [Material Deck plugin](https://github.com/CDeenen/MaterialDeck_SD/releases) (com.cdeenen.materialdeck.streamDeckPlugin). Double clicking should install it
 4. (Optionally, but highly recommended for first-timers) install one of the [default profiles](https://github.com/CDeenen/MaterialDeck_SD/releases) (MaterialDeck_xxx.streamDeckProfile). Double clicking should install it
-5. Download the Windows version of [Material Server](https://github.com/CDeenen/MaterialServer/releases/latest), extract it, and run 'Material Server.exe'.
+5. Download and install the Windows version of [Material Companion](https://github.com/MaterialFoundry/MaterialCompanion/releases), refer to the [documentation](https://github.com/MaterialFoundry/MaterialCompanion/wiki) for installation instructions.
 
 Back on Linux:
 1. Open Foundry or access it from your browser
 2. Install the Material Plane module and enable it
-3. In the Material Plane module settings tick 'Enable module' and make sure 'Material Server Address' is set to the default (localhost:3001)
+3. In the Material Plane module settings tick 'Enable module' and make sure 'Material Companion Address' is set to the default (localhost:3001)
 
 Hopefully it now works!<br>
 <br>
-You'll have to start the virtual machine, the Stream Deck app, and Material Server every time you want to use it.
+You'll have to start the virtual machine, the Stream Deck app, and Material Companion every time you want to use it.
