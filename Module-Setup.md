@@ -24,9 +24,8 @@ Below that, you will find the following settings:
 
 ### Material Companion Address
 Finding the correct Material Companion address can be a bit confusing. The important thing is that you distinguish between the Foundry server and your Foundry client. When you use Foundry, there is a single server, and multiple clients (one for each player). The client is usually a web browser, but this can also be the Foundry app if you use that to access the game.<br>
-For setting the address, the location of the Foundry server does not matter. It can be on your pc, on the Forge, or anywhere you want.<br>
-For most people, the Foundry client (either a browser or the Foundry application), the Stream Deck and Material Companion are on the same computer. In this case, you can (usually) set the address to 'localhost:3001'.<br>
-Only if you have the Stream Deck and Material Companion on a different computer, do you need to change the address to something else. In this case you can refer to the 'Alternative Material Companion Address' in the 'Overview' tab in Material Companion and fill in that adress as the Material Companion Address. While this setup is not recommended, it can work if you really want it.<br>
+For setting the address, the location of the Foundry server does not matter. It can be on your pc, on the Forge, or anywhere you want.<br>Material Deck and Companion only care about the client. For most people, the Foundry client (either a browser or the Foundry application), the Stream Deck and Material Companion are on the same computer. In this case, you can (usually) set the address to 'localhost:3001'.<br>
+Only if you have the Stream Deck and Material Companion on a different computer, do you need to change the address to something else. In this case you can refer to the 'Alternative Material Companion Address' in the 'Overview' tab in Material Companion and fill in that address as the Material Companion Address. While this setup is not recommended, it can work if you really want it.<br>
 **Even if you think you need to set the address to anything different than 'localhost:3001', I suggest you first give 'localhost:3001' a try.**<br>
 <br>
 If the address is 'localhost:3001', the Foundry server can be either secure or insecure.<br>
