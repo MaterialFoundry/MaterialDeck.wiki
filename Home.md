@@ -10,13 +10,17 @@ If that didn't solve your problem, please [create a new issue](https://github.co
 [![Youtube Video](https://github.com/CDeenen/MaterialDeck/blob/Master/wiki/img/Youtube.png)](https://youtu.be/7h5Ew8cJYxg "FoundryVTT Material Deck Demonstration")
 
 ## Supported Stream Deck Models
-The following Stream Deck models are supported:
+The following Stream Deck models are fully supported:
 * (Normal) Stream Deck MK.1 and MK.2
 * Stream Deck XL
 * Stream Deck Mini
 * Stream Deck Mobile
 
-There are default profile for the normal Stream Deck and the XL, it is possible to customize those to fit the Mini.<br>
+The following Stream Deck models probably work partially (normal buttons only):
+* Stream Deck +
+* Stream Deck Neo
+
+There are default profiles for the normal Stream Deck and the XL, it is possible to customize those to fit the Mini.<br>
 I expect that the profile for the normal Stream Deck also works on Stream Deck Mobile, but this is untested.
 If you create a new profile, I'd appreciate it if you'd be willing to share it with the community. Just contact me on Discord (Cris#6864) or send me an email: info@materialfoundry.nl, and I'll add it to the github page.
 
