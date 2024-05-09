@@ -9,6 +9,10 @@ Because the Stream Deck application is not available for Linux, you'll have to r
 https://github.com/MaterialFoundry/MaterialDeck/releases/latest/download/module.json
 1. Click the 'Install' button
 
+### Installing gaming system specific sub-module
+Gaming system related code requires a sub module which interacts with the core Material Deck module. These sub-modules need to be installed and enabled just like the core module.<br>
+See [here](https://github.com/MaterialFoundry/MaterialDeck/wiki/Gaming-Systems) for a list of supported systems and further instructions.
+
 ### Installing the Stream Deck plugin
 You first have to download and install the [Stream Deck software](https://www.elgato.com/en/gaming/downloads), you can then install the plugin:
 
