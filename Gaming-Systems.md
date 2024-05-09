@@ -14,6 +14,10 @@ The following gaming systems are supported:
 |[Star Wars FFG](https://foundryvtt.com/packages/starwarsffg) | [Material Deck - Star Wars FFG](https://foundryvtt.com/packages/materialdeck-starwarsffg) | [link](https://github.com/MaterialFoundry/MaterialDeck_StarWarsFFG)|[Material Foundry](https://github.com/MaterialFoundry)|
 |[Warhammer Fantasy Roleplay 4e](https://foundryvtt.com/packages/wfrp4e) | [Material Deck - Warhammer Fantasy Roleplay 4e](https://foundryvtt.com/packages/materialdeck-wfrp4e) | [link](https://github.com/MaterialFoundry/MaterialDeck_WFRP4e)|[Material Foundry](https://github.com/MaterialFoundry)|
 
+## Unsupported Systems
+If your gaming system is not supported, it does not automatically mean that you cannot use system-specific features of Material Deck. Many systems are very similar to each other, this means that you might be able to get away with installing a different system. Good ones to try are 'Dungeons & Dragons 5e' and 'Dungeons and Dragons 3.5e', since many systems are based on those.<br>
+When installing a different system than your actual gaming system, Material Deck will by default not recognise it. However, you can force Material Deck to use any system by setting the 'System Override' in the [module settings](https://github.com/MaterialFoundry/MaterialDeck/wiki/Module-Setup).
+
 ## Installation
 The system modules can be installed from the Add-on Modules page in the Foundry setup.<br>
 Search for one of the modules mentioned above and press install.<br>
@@ -23,3 +27,5 @@ Just like any other module, you have to enable the module in the 'Manage Modules
 I'm looking for developers who want to (help) maintain these systems. If you're interested, please let me know.
 
 ## Developing For New Systems
+There is a [system template](https://github.com/MaterialFoundry/MaterialDeck_SystemTemplate) available to make developing new systems easier.<br>
+Follow the steps in the readme to properly configure your module.
