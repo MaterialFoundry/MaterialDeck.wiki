@@ -1,3 +1,5 @@
+Installation instructions can be found [here](https://github.com/MaterialFoundry/MaterialDeck/wiki/Installation).
+
 # Theory of operation
 Material Deck (MD) works by connecting Foundry VTT to a Stream Deck (SD). It is required that you install the module in Foundry, install the SD software, install the SD plugin, and start Material Companion. Instruction on the installation can be found Instructions can be found [here](https://github.com/MaterialFoundry/MaterialDeck/wiki/Installation).<br>
 Communication between Foundry and the SD goes through websockets. Websocket is a communication protocol that allows fast bi-directional data transfer between connected devices. To do this, there needs to be a websocket server, which can then connect to multiple clients. Since both Foundry and the SD plugin are not able to host a server, it is necessary to run a separate server application, like Material Companion.<br>
