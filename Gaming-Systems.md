@@ -1,3 +1,5 @@
+### This documentation is for the old, deprecated Material Deck v1. The new documentation for v2+ can be found [here](https://materialfoundry.github.io/MaterialDeck/).
+
 Starting with v1.7.0, all gaming-system related code has been split up into separate modules.
 
 ## Supported Systems
