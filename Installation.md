@@ -1,3 +1,5 @@
+### This documentation is for the old, deprecated Material Deck v1. The new documentation for v2+ can be found [here](https://materialfoundry.github.io/MaterialDeck/).
+
 ### Introduction
 This page contains installation instructions for Windows and OSX.<br>
 Because the Stream Deck application is not available for Linux, you'll have to run a virtual machine to get it to work. There's separate instructions for Linux users [here](https://github.com/CDeenen/MaterialDeck/wiki/Linux-Instructions).
