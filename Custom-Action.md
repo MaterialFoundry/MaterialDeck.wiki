@@ -1,3 +1,5 @@
+### This documentation is for the old, deprecated Material Deck v1. The new documentation for v2+ can be found [here](https://materialfoundry.github.io/MaterialDeck/).
+
 The Custom Action allows you to fully configure the behavior of a button, either through a macro or from another module.
 
 To use this action, you create a new 'Custom' action and fill in the 'Button Identifier', which can be any value. You then have to register the button.
