@@ -1,3 +1,5 @@
+### This documentation is for the old, deprecated Material Deck v1. The new documentation for v2+ can be found [here](https://materialfoundry.github.io/MaterialDeck/).
+
 Material Deck currently supports a few External Foundry modules.<br>
 Some of these are integrated within the various actions, while others can be found in the 'External Modules' action.
 
