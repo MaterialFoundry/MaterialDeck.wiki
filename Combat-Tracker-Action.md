@@ -1,3 +1,5 @@
+### This documentation is for the old, deprecated Material Deck v1. The new documentation for v2+ can be found [here](https://materialfoundry.github.io/MaterialDeck/).
+
 The Combat Tracker action has function to control the combat, and display Foundry's combat tracker.<br>
 See the image below for an example on how to set up a combat tracker screen. It has been taken from the provided example XL profile.
 
