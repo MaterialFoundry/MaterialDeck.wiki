@@ -1,3 +1,5 @@
+### This documentation is for the old, deprecated Material Deck v1. The new documentation for v2+ can be found [here](https://materialfoundry.github.io/MaterialDeck/).
+
 While many actions can automatically assign icons to the Stream Deck buttons, you might want to customize them. There are multiple ways to change the default icons:
 
 ## Icon Override (preferred)
