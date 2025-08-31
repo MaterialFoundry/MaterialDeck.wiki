@@ -1,3 +1,5 @@
+### This documentation is for the old, deprecated Material Deck v1. The new documentation for v2+ can be found [here](https://materialfoundry.github.io/MaterialDeck/).
+
 The Move action allows you to move or rotate the selected token, or move and pan the canvas.<br>
 <br>
 The image below gives an example of using the Move action in a token control screen. It has been taken from the provided example XL profile.
