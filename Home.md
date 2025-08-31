@@ -1,3 +1,5 @@
+### This documentation is for the old, deprecated Material Deck v1. The new documentation for v2+ can be found [here](https://materialfoundry.github.io/MaterialDeck/).
+
 Material Deck is a Foundry VTT module that allows you to control certain Foundry functions using an Elgato Stream Deck.
 
 Feel free to join the [Material Foundry Discord server](https://discord.gg/3hd4G6TkmA) that's dedicated to hardware based Foundry modules. There you can discuss this and other modules, discuss any problems you run into, or ask questions about these modules.
