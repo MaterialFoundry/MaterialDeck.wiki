@@ -1,3 +1,5 @@
+### This documentation is for the old, deprecated Material Deck v1. The new documentation for v2+ can be found [here](https://materialfoundry.github.io/MaterialDeck/).
+
 ## Introduction
 Unfortunately, the Stream Deck appication is not available for Linux, which makes it more complex to get Material Deck running on Linux.<br>
 While [streamdeck_ui](https://timothycrosley.github.io/streamdeck-ui/) exists to connect a Stream Deck to a Linux machine, it unfortunately does not allow the installation of normal Stream Deck plugins (which Material Deck requires). I have tried installing the Windows application on Linux through Wine, but could not get it to work. The only thing I've been able to get to work is to run the Stream Deck application on a Windows 10 virtual machine.<br>
