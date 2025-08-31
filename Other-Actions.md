@@ -1,3 +1,5 @@
+### This documentation is for the old, deprecated Material Deck v1. The new documentation for v2+ can be found [here](https://materialfoundry.github.io/MaterialDeck/).
+
 With the Other Actions action, you can do various things.
 
 ## Mode
